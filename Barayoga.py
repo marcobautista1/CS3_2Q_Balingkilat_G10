@@ -2,21 +2,22 @@ class MusicContain:
     def __init__(self):
         self.contents = []
     
-    def addSong(self, song):
+    def addSong(self,song):
         self.contents.append(song)
         
     def getAll(self):
-        for item in self.contents:
-            print(item)
+        return self.contents
+        for obj in self.contents:
+            print(obj)
             
     def getSong(self, song):
-        for item in self.contents:
-            if item == song:
-                print(item)
+        for song in self.contents:
+            if song.title == song:
+                print(song)
                 
     def removeSong(self, song):
-        for item in self.contents:
-            if item == song:
+        for song in self.contents:
+            if song.title == song:
                 self.contents.remove(song)
                 
     def countSongs(self):
@@ -28,4 +29,3 @@ class MusicContain:
         
     def __del__(self):
         del self.contents
-     
