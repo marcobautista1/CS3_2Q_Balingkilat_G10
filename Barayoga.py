@@ -14,11 +14,15 @@ class MusicContain:
         for song in self.contents:
             if song.title == song:
                 print(song)
+            else:
+                print("Song not found.")
                 
     def removeSong(self, song):
         for song in self.contents:
             if song.title == song:
                 self.contents.remove(song)
+            else:
+                print("Song not found.")
                 
     def countSongs(self):
         if len(self.contents) == 1:
